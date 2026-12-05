@@ -1,14 +1,10 @@
 // All talking to the backend happens here.
-const isLocalHost =
-  typeof window !== "undefined" &&
-  (window.location.hostname === "localhost" ||
-    window.location.hostname === "127.0.0.1");
+const DEFAULT_API_URL =
+  "https://vibe-coding-challenge-2-0-parcel-x-ecru.vercel.app/api";
 
 const BASE = process.env.API_URL
   ? process.env.API_URL.trim().replace(/\/+$/, "")
-  : isLocalHost
-    ? "https://vibe-coding-challenge-2-0-parcel-x-ecru.vercel.app/api"
-    : "";
+  : DEFAULT_API_URL;
 
 // ---------- login storage ----------
 export const getToken = () => localStorage.getItem("token");
