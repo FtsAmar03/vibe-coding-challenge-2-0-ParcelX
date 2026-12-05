@@ -7,7 +7,7 @@ const isLocalHost =
 const BASE = process.env.API_URL
   ? process.env.API_URL.trim().replace(/\/+$/, "")
   : isLocalHost
-    ? "https://vibe-coding-challenge-2-0-parcel-mf.vercel.app/api"
+    ? "https://vibe-coding-challenge-2-0-parcel-x-ecru.vercel.app/api"
     : "";
 
 // ---------- login storage ----------
