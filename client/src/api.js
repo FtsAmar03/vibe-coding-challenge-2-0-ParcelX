@@ -2,9 +2,14 @@
 const DEFAULT_API_URL =
   "https://vibe-coding-challenge-2-0-parcel-x-ecru.vercel.app/api";
 
-const BASE = process.env.API_URL
+const rawApiUrl = process.env.API_URL
   ? process.env.API_URL.trim().replace(/\/+$/, "")
-  : DEFAULT_API_URL;
+  : "";
+
+const BASE =
+  rawApiUrl && !/^https?:\/\/vercel\.com\//i.test(rawApiUrl)
+    ? rawApiUrl
+    : DEFAULT_API_URL;
 
 // ---------- login storage ----------
 export const getToken = () => localStorage.getItem("token");
