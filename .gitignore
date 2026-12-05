@@ -1,11 +1,15 @@
 # Dependencies
 node_modules/
+client/node_modules/
+server/node_modules/
 .pnp
 .pnp.js
 
 # Parcel Cache & Build Output
 .parcel-cache/
+client/.parcel-cache/
 dist/
+client/dist/
 build/
 academy-desk/
 
@@ -17,12 +21,19 @@ yarn-debug.log*
 yarn-error.log*
 parcel-debug.log*
 
-# Environment variables
+# Environment variables (keep .env.example files tracked)
 .env
+client/.env
+server/.env
 .env.local
+client/.env.local
+server/.env.local
 .env.development.local
 .env.test.local
 .env.production.local
+!.env.example
+!client/.env.example
+!server/.env.example
 
 # Operating System Files
 .DS_Store
